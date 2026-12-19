@@ -12,6 +12,8 @@ This repository holds the public installers and update feed for **GhostEdit Stud
 | macOS Apple Silicon (arm64) | `GhostEdit-Studio-PRO-<version>-mac-arm64.dmg` |
 | macOS Intel (x64) | `GhostEdit-Studio-PRO-<version>-mac-x64.dmg` |
 
+> **Note:** GitHub automatically adds **Source code (zip)** and **Source code (tar.gz)** links under every release's Assets. Those archives contain only this README file — the app is closed source and its source is kept in a private repository. Please ignore those two links and download the `.exe` or `.dmg` installer instead.
+
 ## Installation notes
 
 - **Windows:** run the `.exe` installer. The build is not code-signed yet, so Windows SmartScreen may show a warning. Choose **More info → Run anyway** if you trust the download.
